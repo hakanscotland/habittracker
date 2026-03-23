@@ -1,0 +1,29 @@
+# Environment / secrets
+.env
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverrideIcon
+__MACOSX/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
+php_error.log
+
+# Composer (not used, but just in case)
+/vendor/
+composer.lock
+
+# Node (not used, but just in case)
+node_modules/
+
+# Temp / uploads
+/uploads/
+/tmp/
